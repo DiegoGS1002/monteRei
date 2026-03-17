@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.page-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  background: #fff;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+}
+
+.card-header {
+  background: linear-gradient(135deg, #e8580a, #c0390a);
+  padding: 28px 24px 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.brand-title {
+  font-size: 2.8rem;
+  font-weight: 900;
+  letter-spacing: 4px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+.brand-sub {
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  opacity: 0.9;
+  margin-top: 4px;
+  text-transform: uppercase;
+}
+
+.tabs {
+  display: flex;
+  border-bottom: 2px solid #eee;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  background: #f7f7f7;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: #666;
+  transition: all 0.2s;
+}
+
+.tab-btn.active {
+  background: #fff;
+  color: #e8580a;
+  border-bottom: 3px solid #e8580a;
+  margin-bottom: -2px;
+}
+
+.tab-btn:hover:not(.active) {
+  background: #eee;
+}
+
+.tab-content {
+  padding: 28px 28px 20px;
+}
+
+.tab-content.hidden {
+  display: none;
+}
+
+.field {
+  margin-bottom: 18px;
+}
+
+.field label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+.field input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  outline: none;
+}
+
+.field input:focus {
+  border-color: #e8580a;
+  box-shadow: 0 0 0 3px rgba(232, 88, 10, 0.15);
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 13px;
+  background: linear-gradient(135deg, #e8580a, #c0390a);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+  margin-top: 4px;
+  letter-spacing: 0.5px;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.status-msg {
+  text-align: center;
+  margin-top: 12px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  min-height: 20px;
+  color: #e8580a;
+}
+
+.status-msg.success {
+  color: #28a745;
+}
+
+.status-msg.error {
+  color: #dc3545;
+}
+
+.card-footer {
+  text-align: center;
+  padding: 16px 28px 22px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.card-footer a {
+  color: #e8580a;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.card-footer a:hover {
+  opacity: 0.75;
+  text-decoration: underline;
+}

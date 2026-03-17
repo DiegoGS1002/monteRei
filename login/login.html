@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro e Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="page-wrapper">
+
+    <div class="card">
+      <div class="card-header">
+        <h1 class="brand-title">MR</h1>
+        <p class="brand-sub">Parafusos &amp; Ferramentas</p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" onclick="showTab('login')">Entrar</button>
+        <button class="tab-btn" onclick="showTab('cadastro')">Cadastrar</button>
+      </div>
+
+      <!-- LOGIN -->
+      <div class="tab-content" id="tab-login">
+        <form id="loginForm">
+          <div class="field">
+            <label for="loginUsername">Usuário</label>
+            <input type="text" id="loginUsername" name="loginUsername" placeholder="Seu usuário" required>
+          </div>
+          <div class="field">
+            <label for="loginPassword">Senha</label>
+            <input type="password" id="loginPassword" name="loginPassword" placeholder="Sua senha" required>
+          </div>
+          <button class="btn-primary" type="submit">Entrar</button>
+          <p id="loginStatus" class="status-msg"></p>
+        </form>
+      </div>
+
+      <!-- CADASTRO -->
+      <div class="tab-content hidden" id="tab-cadastro">
+        <form id="cadastroForm">
+          <div class="field">
+            <label for="username">Usuário</label>
+            <input type="text" id="username" name="username" placeholder="Escolha um usuário" required>
+          </div>
+          <div class="field">
+            <label for="password">Senha</label>
+            <input type="password" id="password" name="password" placeholder="Escolha uma senha" required>
+          </div>
+          <div class="field">
+            <label for="confirmPassword">Confirmar Senha</label>
+            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirme sua senha" required>
+          </div>
+          <button class="btn-primary" type="submit">Cadastrar</button>
+          <p id="cadastroStatus" class="status-msg"></p>
+        </form>
+      </div>
+
+      <div class="card-footer">
+        <a href="../projeto loja MR/site.html">Acessar Loja MR &rarr;</a>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="loginJava/script.js"></script>
+</body>
+</html>

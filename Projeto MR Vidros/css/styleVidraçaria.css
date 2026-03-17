@@ -1,0 +1,272 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #222;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #0d2137;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+}
+
+header a img {
+  transition: transform 0.2s;
+}
+header a img:hover {
+  transform: scale(1.1);
+}
+
+nav {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.botao {
+  background: transparent;
+  border: 1.5px solid rgba(255,255,255,0.25);
+  border-radius: 6px;
+  padding: 6px 14px;
+  cursor: pointer;
+  color: #fff;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: background 0.2s, border-color 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0 3px;
+}
+
+.botao a {
+  color: #fff;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.botao:hover {
+  background: rgba(30, 136, 229, 0.85);
+  border-color: #1e88e5;
+}
+
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #0d2137 0%, #163556 100%);
+  padding: 60px 8%;
+  min-height: 380px;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  color: #fff;
+  flex: 1;
+  min-width: 240px;
+}
+
+.hero-text h1 {
+  font-size: 2.6rem;
+  font-weight: 900;
+  color: #64b5f6;
+  text-align: left;
+  line-height: 1.1;
+}
+
+.hero-text p {
+  font-size: 1.05rem;
+  color: #cdd7e0;
+  margin-top: 16px;
+  text-align: left;
+  max-width: 440px;
+  line-height: 1.6;
+}
+
+.hero-img {
+  flex: 1;
+  min-width: 240px;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-img img {
+  max-width: 420px;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 24px rgba(0,0,0,0.5));
+}
+
+.info-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  padding: 60px 8%;
+  gap: 40px;
+  flex-wrap: wrap;
+  border-bottom: 3px solid #f0f0f0;
+}
+
+.info-section.reverse {
+  flex-direction: row-reverse;
+  background: #fafafa;
+}
+
+.info-text {
+  flex: 1;
+  min-width: 240px;
+  color: #333;
+}
+
+.info-text h1,
+.info-text h2 {
+  font-size: 1.9rem;
+  color: #0d2137;
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+.info-text p {
+  font-size: 0.98rem;
+  color: #555;
+  line-height: 1.7;
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.info-text h3 {
+  font-size: 1.1rem;
+  color: #1e88e5;
+  margin-top: 18px;
+  margin-bottom: 6px;
+  text-align: left;
+}
+
+.info-text h4 {
+  font-size: 0.88rem;
+  color: #999;
+  margin-top: 10px;
+  font-style: italic;
+  text-align: left;
+}
+
+.info-text ul {
+  list-style: none;
+  padding: 0;
+}
+
+.info-text ul li {
+  padding: 3px 0;
+  color: #555;
+  font-size: 0.95rem;
+  text-align: left;
+}
+
+.info-text ul li::before {
+  content: '• ';
+  color: #1e88e5;
+  font-weight: bold;
+}
+
+.info-img {
+  flex: 1;
+  min-width: 240px;
+  display: flex;
+  justify-content: center;
+}
+
+.info-img img {
+  max-width: 420px;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+  filter: drop-shadow(0 4px 16px rgba(0,0,0,0.12));
+}
+
+.disclaimer {
+  background: #e3f2fd;
+  border-left: 4px solid #1e88e5;
+  padding: 14px 6%;
+  font-size: 0.85rem;
+  color: #1a3a52;
+  line-height: 1.5;
+}
+
+.brands-section {
+  background: #fff;
+  padding: 30px 6% 20px;
+  border-top: 3px solid #f0f0f0;
+}
+
+.brands-section h3 {
+  text-align: center;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+.brands-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+}
+
+.brands-grid img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  filter: grayscale(30%);
+  transition: filter 0.2s, transform 0.2s;
+}
+
+.brands-grid img:hover {
+  filter: grayscale(0%);
+  transform: scale(1.1);
+}
+
+footer.creator-footer {
+  background: #0d2137;
+  color: #aac4db;
+  padding: 20px 6%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  font-size: 0.85rem;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+footer.creator-footer img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+footer.creator-footer span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
